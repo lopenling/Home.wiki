@@ -10,7 +10,7 @@ The meaning of an end-to-end translation ecosystem can be understood through the
 
 The specific requirements for such an end-to-end translation ecosystem fall under three phases of work and in total nine sub-phases. These can be witnessed in the below graphic.
 
-<img width="800" alt="Screenshot 2023-02-14 at 13 12 43" src="https://user-images.githubusercontent.com/7943188/218720654-06347a0a-b225-49c9-9fe6-4e50f6083b15.png">
+<img width="1249" alt="Screenshot 2023-09-20 at 13 53 47" src="https://github.com/lopenling/Home/assets/7943188/ce821491-de33-45dc-878c-156a2c1f6f49">
 
 ### The Current Status
 
