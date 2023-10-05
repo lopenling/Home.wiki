@@ -4,7 +4,7 @@ The purpose of this document is to provide a sufficiently detailed yet concise o
 
 ## 1. Background
 
-The background information can be learned [here](https://github.com/lopenling/Requests/wiki/Initial-Briefing).
+The background information can be learned [here](https://github.com/lopenling/Home/wiki/Initial-Briefing).
 
 ## 2. Contributors
 
